@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_IASG_P2P3</string>
+    <string name="p1t1">Proyecto color</string>
+    <string name="p1btn1ag">Agregar color</string>
+    <string name="p1btn2apl">Aplicar color</string>
+    <string name="p2t1">Agrega color</string>
+    <string name="p2l1">Nombre del color</string>
+    <string name="p2l2">Valor en hexadecimal</string>
+    <string name="p2h1">Ejemplo Morado</string>
+    <string name="p2h2">Ejemplo #800080</string>
+    <string name="p2btn1gua">Guardar</string>
+    <string name="p2btn2can">Canselar</string>
+</resources>
